@@ -1,0 +1,7 @@
+kafka-python-ng>=2.2.3
+pyiceberg[s3fs,postgres,sqlalchemy]>=0.7.1
+pyarrow>=22.0.0
+pandas>=2.2.3
+psycopg2-binary>=2.9.13
+python-dotenv>=1.0.1
+sqlalchemy>=2.0.35
